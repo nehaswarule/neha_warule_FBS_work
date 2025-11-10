@@ -1,0 +1,6 @@
+num=int(input("enter number to separate digits:"))
+n=num
+while(n!=0):
+    d=n%10
+    n=n//10
+    print(d)
